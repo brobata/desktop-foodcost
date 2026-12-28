@@ -8,13 +8,13 @@ Cost as [freefoodcost.com](https://freefoodcost.com), running locally.
 
 ## Download
 
-Version 1.0.0 ([all releases](https://github.com/brobata/desktop-foodcost/releases))
+Version 1.0.1 ([all releases](https://github.com/brobata/desktop-foodcost/releases))
 
 | Computer | Download | To open it |
 |---|---|---|
-| Windows 10 or 11 | [Free-Food-Cost-1.0.0-win-x64.zip](https://github.com/brobata/desktop-foodcost/releases/download/v1.0.0/Free-Food-Cost-1.0.0-win-x64.zip) | Right-click the zip, then **Extract All**. Open the folder and run **Free Food Cost**. If Windows says it protected your PC, click **More info**, then **Run anyway**. |
-| Mac with Apple silicon (M1 or later) | [Free-Food-Cost-1.0.0-mac-arm64.dmg](https://github.com/brobata/desktop-foodcost/releases/download/v1.0.0/Free-Food-Cost-1.0.0-mac-arm64.dmg) | Drag Free Food Cost into Applications and open it. If the Mac won't open it, go to **System Settings**, then **Privacy & Security**, and click **Open Anyway**. |
-| Linux (64-bit) | [Free-Food-Cost-1.0.0-linux-x86_64.AppImage](https://github.com/brobata/desktop-foodcost/releases/download/v1.0.0/Free-Food-Cost-1.0.0-linux-x86_64.AppImage) | Make it executable (`chmod +x`), then run it. |
+| Windows 10 or 11 | [Free-Food-Cost-1.0.1-win-x64.zip](https://github.com/brobata/desktop-foodcost/releases/download/v1.0.1/Free-Food-Cost-1.0.1-win-x64.zip) | Right-click the zip, then **Extract All**. Open the folder and run **Free Food Cost**. If Windows says it protected your PC, click **More info**, then **Run anyway**. |
+| Mac with Apple silicon (M1 or later) | [Free-Food-Cost-1.0.1-mac-arm64.dmg](https://github.com/brobata/desktop-foodcost/releases/download/v1.0.1/Free-Food-Cost-1.0.1-mac-arm64.dmg) | Drag Free Food Cost into Applications and open it. If the Mac won't open it, go to **System Settings**, then **Privacy & Security**, and click **Open Anyway**. |
+| Linux (64-bit) | [Free-Food-Cost-1.0.1-linux-x86_64.AppImage](https://github.com/brobata/desktop-foodcost/releases/download/v1.0.1/Free-Food-Cost-1.0.1-linux-x86_64.AppImage) | Make it executable (`chmod +x`), then run it. |
 
 The app isn't code-signed yet, which is why Windows and the Mac ask before opening it the
 first time.

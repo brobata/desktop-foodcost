@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
-  "notes": "The first public release of Free Food Cost for desktop.",
+  "version": "1.0.1",
+  "notes": "Fixes the Windows app not starting.",
   "page": "https://github.com/brobata/desktop-foodcost/releases",
   "downloads": {
-    "win": "https://github.com/brobata/desktop-foodcost/releases/download/v1.0.0/Free-Food-Cost-1.0.0-win-x64.zip",
-    "mac": "https://github.com/brobata/desktop-foodcost/releases/download/v1.0.0/Free-Food-Cost-1.0.0-mac-arm64.dmg",
-    "linux": "https://github.com/brobata/desktop-foodcost/releases/download/v1.0.0/Free-Food-Cost-1.0.0-linux-x86_64.AppImage"
+    "win": "https://github.com/brobata/desktop-foodcost/releases/download/v1.0.1/Free-Food-Cost-1.0.1-win-x64.zip",
+    "mac": "https://github.com/brobata/desktop-foodcost/releases/download/v1.0.1/Free-Food-Cost-1.0.1-mac-arm64.dmg",
+    "linux": "https://github.com/brobata/desktop-foodcost/releases/download/v1.0.1/Free-Food-Cost-1.0.1-linux-x86_64.AppImage"
   }
 }
