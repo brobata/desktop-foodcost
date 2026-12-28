@@ -1,5 +1,9 @@
 # Desktop Food Cost
 
+> **This is the original Desktop Food Cost, and it is no longer developed.** The code stays
+> here for reference and the last release still downloads, but it gets no fixes or updates.
+> Recipe costing carries on as **Free Food Cost** at [freefoodcost.com](https://freefoodcost.com).
+
 A professional cross-platform recipe costing and menu management application for restaurants, built with Avalonia UI and .NET 8.
 
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
@@ -7,7 +11,7 @@ A professional cross-platform recipe costing and menu management application for
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Download
+## Download (last release, no longer updated)
 
 [![Download Latest](https://img.shields.io/github/v/release/brobata/desktop-foodcost?label=Download&style=for-the-badge)](https://github.com/brobata/desktop-foodcost/releases/latest)
 
@@ -57,10 +61,6 @@ Desktop Food Cost helps restaurant owners, chefs, and kitchen managers calculate
 - **Unit Conversions**: Intelligent unit conversion system (weight, volume, each)
 - **Shopping Lists**: Generate shopping lists from recipes and entrees
 - **Portion Calculator**: Scale recipes up or down with automatic recalculation
-
-## Screenshots
-
-*Screenshots coming soon*
 
 ## Technology Stack
 
@@ -171,16 +171,7 @@ Automatic backups are created daily in the `Backups` subdirectory. You can also 
 
 ## Contributing
 
-Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Roadmap
-
-- [ ] Cloud sync option (Supabase backend)
-- [ ] Mobile companion app
-- [ ] Menu engineering analytics
-- [ ] Vendor price comparison
-- [ ] Inventory management integration
-- [ ] Multi-language support
+This repository is no longer developed, so issues and pull requests here are not monitored.
 
 ## License
 
@@ -188,7 +179,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-**Brobata** - [brobata.com](https://brobata.com)
+**Brobata, LLC** - [brobata.com](https://brobata.com)
 
 ## Acknowledgments
 
